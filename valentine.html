@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Will you be my Valentine?</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fecfef);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #333;
+    }
+    .card {
+      background: white;
+      padding: 30px 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      text-align: center;
+      max-width: 400px;
+    }
+    .card h1 {
+      margin-bottom: 10px;
+    }
+    .card p {
+      margin-top: 0;
+      margin-bottom: 25px;
+    }
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      position: relative;
+    }
+    button {
+      border: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    #yesBtn1, #yesBtn2 {
+      background: #ff4b6e;
+      color: white;
+    }
+    #yesBtn1:hover,
+    #yesBtn2:hover {
+      transform: scale(1.07);
+      background: #ff224d;
+    }
+    #message {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Will you be my Valentine? 💘</h1>
+    <p>From: David Williams</p>
+    <div class="buttons">
+      <button id="yesBtn1">Yes, negrito 💕</button>
+      <button id="yesBtn2">Yes, nigga 😈</button>
+    </div>
+    <div id="message">Yay!! 🥰 See you on Valentine's Day 💖</div>
+  </div>
+
+  <script>
+    const yes1 = document.getElementById("yesBtn1");
+    const yes2 = document.getElementById("yesBtn2");
+    const msg  = document.getElementById("message");
+
+    function showMsg() {
+      msg.style.display = "block";
+    }
+
+    yes1.addEventListener("click", showMsg);
+    yes2.addEventListener("click", showMsg);
+  </script>
+</body>
+</html>
